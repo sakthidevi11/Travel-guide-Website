@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find your next getaway with Suntrail Travel. Explore destinations and simple holiday packages.">
+  <title>Suntrail Travel | Find your next getaway</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Suntrail Travel home">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>suntrail<span class="brand-light"> travel</span></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="sr-only">Open navigation menu</span>
+      </button>
+
+      <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#packages">Packages</a>
+        <a class="nav-contact" href="#contact">Contact us <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <p class="eyebrow hero-eyebrow"><span aria-hidden="true">✦</span> YOUR NEXT CHAPTER STARTS HERE</p>
+        <h1 id="hero-title">Go where you<br>feel most <span>alive.</span></h1>
+        <p class="hero-copy">A little more sunshine. A lot more happiness.<br>Find a place to be youu!</p>
+        <a class="button button-coral" href="#destinations">Explore destinations <span aria-hidden="true">→</span></a>
+        <div class="hero-note"><span class="note-sparkle" aria-hidden="true">✳</span> Small trips. Big memories.</div>
+      </div>
+      <div class="hero-caption" aria-hidden="true">Somewhere, Bali · 08° 24' S, 115° 11' E</div>
+    </section>
+
+    <section class="section destinations-section" id="destinations" aria-labelledby="destinations-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">A WORLD OF POSSIBILITY</p>
+            <h2 id="destinations-title">Places to <span>fall for.</span></h2>
+            <p class="section-intro">The kind of places that stay with you long after you unpack.</p>
+          </div>
+          <div class="search-wrap">
+            <label class="sr-only" for="destination-search">Search destinations by name</label>
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="destination-search" type="search" placeholder="Find your somewhere..." autocomplete="off">
+          </div>
+        </div>
+
+        <p class="search-status" id="search-status" aria-live="polite"></p>
+        <div class="destination-grid" id="destination-grid">
+          <article class="destination-card" data-destination-card data-name="Bali">
+            <div class="destination-image">
+              <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Traditional Balinese temple surrounded by tropical greenery" loading="lazy">
+              <span class="image-tag">Island time</span>
+            </div>
+            <div class="destination-info">
+              <p class="destination-location">INDONESIA <span aria-hidden="true">·</span> ASIA</p>
+              <h3>Bali</h3>
+              <p>Slow mornings, emerald rice terraces, and sunsets worth staying up for.</p>
+              <a class="text-link" href="#contact" data-destination-link="Bali">Let’s go <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="destination-card" data-destination-card data-name="Amalfi Coast">
+            <div class="destination-image">
+              <img src="https://images.unsplash.com/photo-1533587851505-d119e13fa0d7?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Colorful seaside village on the Amalfi Coast" loading="lazy">
+              <span class="image-tag">La dolce vita</span>
+            </div>
+            <div class="destination-info">
+              <p class="destination-location">ITALY <span aria-hidden="true">·</span> EUROPE</p>
+              <h3>Amalfi Coast</h3>
+              <p>Sea-sprayed drives, lemon groves, and long lunches by the water.</p>
+              <a class="text-link" href="#contact" data-destination-link="Amalfi Coast">Let’s go <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="destination-card" data-destination-card data-name="Marrakech">
+            <div class="destination-image">
+              <img src="https://images.unsplash.com/photo-1539020140153-e479b8c22e70?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Warm-toned architecture and busy streets in Marrakech" loading="lazy">
+              <span class="image-tag">A little magic</span>
+            </div>
+            <div class="destination-info">
+              <p class="destination-location">MOROCCO <span aria-hidden="true">·</span> AFRICA</p>
+              <h3>Marrakech</h3>
+              <p>Get wonderfully lost among lively souks, courtyards, and spice-filled air.</p>
+              <a class="text-link" href="#contact" data-destination-link="Marrakech">Let’s go <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="destination-card" data-destination-card data-name="Kyoto">
+            <div class="destination-image">
+              <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Historic Kyoto street framed by traditional Japanese buildings" loading="lazy">
+              <span class="image-tag">Find your calm</span>
+            </div>
+            <div class="destination-info">
+              <p class="destination-location">JAPAN <span aria-hidden="true">·</span> ASIA</p>
+              <h3>Kyoto</h3>
+              <p>Temple paths, quiet tea houses, and beauty tucked into every detail.</p>
+              <a class="text-link" href="#contact" data-destination-link="Kyoto">Let’s go <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+        <p class="no-results" id="no-results" hidden>No destinations found. Try another name.</p>
+      </div>
+    </section>
+
+    <section class="section packages-section" id="packages" aria-labelledby="packages-title">
+      <div class="container">
+        <div class="packages-heading">
+          <div>
+            <p class="eyebrow">GOOD THINGS, ALL PLANNED</p>
+            <h2 id="packages-title">A little trip, <span>a lot of joy.</span></h2>
+            <p class="section-intro">Thoughtful getaways with room to make them your own.</p>
+          </div>
+          <a class="text-link all-packages-link" href="#contact">Ask us about a trip <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="package-grid">
+          <article class="package-card">
+            <div class="package-top"><span class="package-number">01</span><span class="package-symbol" aria-hidden="true">☼</span></div>
+            <p class="package-kicker">A SUNNY RESET</p>
+            <h3>Island Days</h3>
+            <p class="package-description">Trade your to-do list for salt air, slow days, and a stay close to the sea.</p>
+            <div class="package-details"><span>⏱ &nbsp;5 days / 4 nights</span><strong>From $849 <small>/ person</small></strong></div>
+            <a class="button button-outline" href="#contact" data-package-link="Bali">Enquire about this trip <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="package-card package-featured">
+            <div class="package-top"><span class="package-number">02</span><span class="package-symbol" aria-hidden="true">✳</span></div>
+            <p class="package-kicker">A CHANGE OF SCENE</p>
+            <h3>Old Town, New Stories</h3>
+            <p class="package-description">A long weekend of winding lanes, local flavours, and one more photo stop.</p>
+            <div class="package-details"><span>⏱ &nbsp;4 days / 3 nights</span><strong>From $1,190 <small>/ person</small></strong></div>
+            <a class="button button-outline" href="#contact" data-package-link="Amalfi Coast">Enquire about this trip <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="package-card">
+            <div class="package-top"><span class="package-number">03</span><span class="package-symbol" aria-hidden="true">✺</span></div>
+            <p class="package-kicker">ROOM TO WANDER</p>
+            <h3>Faraway Feeling</h3>
+            <p class="package-description">More time to explore the little corners and moments you didn't plan for.</p>
+            <div class="package-details"><span>⏱ &nbsp;8 days / 7 nights</span><strong>From $1,650 <small>/ person</small></strong></div>
+            <a class="button button-outline" href="#contact" data-package-link="Kyoto">Enquire about this trip <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+        <p class="pricing-note">Prices are a starting point and can change with dates, availability, and your plans.</p>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+        <div class="contact-copy">
+          <p class="eyebrow">LET'S MAKE A PLAN</p>
+          <h2 id="contact-title">Your somewhere<br>is <span>calling.</span></h2>
+          <p>Tell us what you’re dreaming about. We’ll help you find a trip that feels just right.</p>
+          <div class="contact-aside"><span aria-hidden="true">✳</span><strong>No pressure. Just possibilities.</strong></div>
+        </div>
+        <form class="enquiry-form" id="enquiry-form" novalidate>
+          <div class="form-heading">
+            <h3>Start with a hello</h3>
+            <p>Share a few details and let the daydreaming begin.</p>
+          </div>
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="e.g. Alex Morgan" required aria-describedby="name-error">
+            <span class="field-error" id="name-error"></span>
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="email-error">
+            <span class="field-error" id="email-error"></span>
+          </div>
+          <div class="field">
+            <label for="destination">Where would you like to go?</label>
+            <select id="destination" name="destination" required aria-describedby="destination-error">
+              <option value="">Choose a destination</option>
+              <option value="Bali">Bali</option>
+              <option value="Amalfi Coast">Amalfi Coast</option>
+              <option value="Marrakech">Marrakech</option>
+              <option value="Kyoto">Kyoto</option>
+              <option value="Not sure yet">Not sure yet</option>
+            </select>
+            <span class="field-error" id="destination-error"></span>
+          </div>
+          <button class="button button-coral form-submit" type="submit">Send my enquiry <span aria-hidden="true">→</span></button>
+          <p class="form-note">This demo form stays on this page; no information is sent or stored.</p>
+          <p class="form-feedback" id="form-feedback" role="status" tabindex="-1" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">✦</span><span>suntrail<span class="brand-light"> travel</span></span></a>
+      <p>Make room for somewhere new. <span aria-hidden="true">✳</span></p>
+      <a class="back-to-top" href="#home">Back to top ↑</a>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Suntrail Travel</span><span>Made for curious hearts.</span></div>
+  </footer>
+</body>
+</html>
